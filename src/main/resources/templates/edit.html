@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Registro</title>
+</head>
+<body>
+    <h2>Editar Usuário</h2>
+
+        <form th:action="@{/editar/{id}(id=${userAtualUnique.id})}" method="POST">
+
+            <label>Nome:</label>
+            <input type="text" name="nome" th:value="${userAtualUnique.nome}" required><br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email" th:value="${userAtualUnique.email}" required><br><br>
+
+            <label>Idade:</label>
+            <input type="number" name="idade" th:value="${userAtualUnique.idade}" required><br><br>
+
+            <button type="submit">Salvar Alterações</button>
+        </form>
+
+        <br>
+    <a href="/">Cancelar e voltar</a>
+</body>
+</html>

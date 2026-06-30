@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Visualizar Registro</title>
+</head>
+    <body>
+
+        <h2>Detalhes do Registro</h2>
+
+            <div th:if="${registro != null}">
+                <p><strong>ID:</strong> <span th:text="${registro.id}"></span></p>
+                <p><strong>Nome:</strong> <span th:text="${registro.nome}"></span></p>
+                <p><strong>Email:</strong> <span th:text="${registro.email}"></span></p>
+                <p><strong>Idade:</strong> <span th:text="${registro.idade}"></span></p>
+            </div>
+
+            <div th:if="${registro == null}">
+                <p style="color: red;">Registro não encontrado para o ID informado.</p>
+            </div>
+
+        <a href="/">Voltar ao início</a>
+
+    </body>
+</html>
