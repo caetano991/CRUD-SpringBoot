@@ -33,7 +33,7 @@ Implementado o uso de `return "redirect:/";` em rotas de modificação (`POST`).
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **Java 17**
+* **Java 25**
 * **Spring Boot 3.x**
     * Spring Web (Mapeamento de rotas GET e POST)
     * Spring Data JPA (Persistência e comunicação ORM)
